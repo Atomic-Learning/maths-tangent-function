@@ -1,22 +1,17 @@
 {
-    "title": "",
-    "slug": "",
-    "description": "",
+    "title": "Maths; The Tangent Function",
+    "slug": "maths-tangent-function",
+    "description": "An introduction to the tangent (tan) function in maths.",
     "authors": [
-        "",
-        ""
+        "chris-cooling"
     ],
     "tags": [
-        "",
-        ""
+        "maths"
     ],
-    "duration": 0,
+    "duration": 2,
     "prerequisites": [
-        "",
-        ""
+        "maths-trigonometry-sine-cosine"
     ],
     "related": [
-        "",
-        ""
     ]
 }
