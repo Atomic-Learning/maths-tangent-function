@@ -10,6 +10,7 @@
     ],
     "duration": 2,
     "prerequisites": [
+        "maths-radians",
         "maths-trigonometry-sine-cosine"
     ],
     "related": [
